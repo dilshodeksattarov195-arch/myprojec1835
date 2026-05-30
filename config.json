@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "loggerdender",
+        "uuid": 12382580,
+        "checksum": "i8i4w9"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "production"
+    }
+}
